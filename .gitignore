@@ -1,0 +1,56 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE files
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Keep ML models & data
+# (IMPORTANT: DO NOT IGNORE)
+# =========================
+
+!*.pkl
+!*.joblib
+!*.h5
+!*.csv
+!*.json
+
+# If inside folders
+!models/
+!data/
+
+# =========================
+# Optional: large files (if needed later)
+# =========================
+# *.csv (REMOVE THIS LINE if you want to ignore CSVs instead)
